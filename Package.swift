@@ -23,7 +23,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/apple/swift-homomorphic-encryption.git",
-            revision: "68675885a9b1ca4229014ce50ce651c3f369b8c6"),
+            revision: "5f0e7a84cf1b1babdc29037d714457f171f53649"),
         .package(url: "https://github.com/apple/swift-argument-parser.git", from: "1.2.0"),
         .package(url: "https://github.com/grpc/grpc-swift-2", from: "2.0.0"),
         .package(url: "https://github.com/grpc/grpc-swift-nio-transport", from: "2.0.0"),
